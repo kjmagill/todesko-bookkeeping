@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Lauren Todesko Bookkeeping">
+  <rect width="64" height="64" rx="12" fill="#1C2433"/>
+  <path d="M10 25.5C16.6 16.2 25.2 15.2 31 18.2V44.6L10 50.2V25.5Z" fill="#F4F0E6"/>
+  <path d="M54 25.5C47.4 16.2 38.8 15.2 33 18.2V44.6L54 50.2V25.5Z" fill="#FBF8F2"/>
+  <rect x="27.6" y="11.4" width="8.8" height="34.6" rx="1.1" fill="#C4A15A"/>
+  <rect x="27.6" y="7.4" width="8.8" height="5" rx="1.1" fill="#E4B2A6"/>
+  <rect x="27.6" y="11.2" width="8.8" height="1.8" fill="#1C2433"/>
+  <path d="M27.6 45.6H36.4L32 55.2Z" fill="#F4F0E6"/>
+  <path d="M30.5 51.2H33.5L32 54Z" fill="#1C2433"/>
+</svg>

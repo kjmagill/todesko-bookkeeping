@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 96" fill="none" role="img" aria-label="Lauren Todesko Bookkeeping, LLC">
+  <title>Lauren Todesko Bookkeeping, LLC</title>
+  <g transform="translate(8 8)">
+    <path d="M8.5 29.2C17.8 16.8 29.6 15.4 37.4 19.4V56.2L8.5 63.6V29.2Z" fill="#F4F0E6"/>
+    <path d="M71.5 29.2C62.2 16.8 50.4 15.4 42.6 19.4V56.2L71.5 63.6V29.2Z" fill="#FBF8F2"/>
+    <path d="M15.2 36.2H32M15.2 41.6H28" stroke="#1C2433" stroke-width="1.15" stroke-linecap="round" opacity=".28"/>
+    <path d="M48 36.2H64.8M52 41.6H64.8" stroke="#1C2433" stroke-width="1.15" stroke-linecap="round" opacity=".28"/>
+    <rect x="34.4" y="12.6" width="11.2" height="45.2" rx="1.3" fill="#C4A15A"/>
+    <rect x="34.4" y="6.8" width="11.2" height="6.8" rx="1.3" fill="#E4B2A6"/>
+    <rect x="34.4" y="12.4" width="11.2" height="2.3" fill="#1C2433"/>
+    <path d="M34.4 57.5H45.6L40 70.2Z" fill="#F4F0E6"/>
+    <path d="M38.2 64.8H41.8L40 68.4Z" fill="#1C2433"/>
+    <g transform="translate(40 34.5) rotate(-90)" fill="#3E2C0C">
+      <text text-anchor="middle" dominant-baseline="central" font-family="Futura, 'Century Gothic', 'Avenir Next', sans-serif" font-size="5.2" font-weight="700" letter-spacing="1.15">LTB</text>
+    </g>
+  </g>
+  <text x="108" y="46" fill="#F4F0E6" font-family="Palatino, 'Palatino Linotype', 'Iowan Old Style', Georgia, serif" font-size="28">Lauren Todesko</text>
+  <text x="110" y="68" fill="#C4A15A" font-family="'Avenir Next', Futura, 'Century Gothic', sans-serif" font-size="13" font-weight="600" letter-spacing="3.1">BOOKKEEPING, LLC</text>
+</svg>
