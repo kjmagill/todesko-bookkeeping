@@ -1591,3 +1591,43 @@ html:has(.badge-viewer[open]) {
     animation: none !important;
   }
 }
+
+
+/* Utility pages and form guidance ----------------------- */
+
+.error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.error-help {
+  margin-inline: 0.35rem;
+  text-underline-offset: 0.2em;
+}
+
+.support-access {
+  max-width: 34rem;
+  margin-top: 2rem;
+}
+
+.support-access h2 {
+  margin-bottom: 0.55rem;
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  line-height: 1.15;
+}
+
+.support-access a {
+  text-underline-offset: 0.18em;
+}
+
+.form-privacy-note {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
