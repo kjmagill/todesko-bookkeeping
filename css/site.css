@@ -244,7 +244,7 @@ body.nav-open .site-header {
 
 .brand-wordmark {
   display: block;
-  width: 156px;
+  width: 204px;
   height: auto;
   flex: none;
 }
@@ -1169,7 +1169,7 @@ body.nav-open .site-header {
 }
 
 .footer-wordmark {
-  width: 156px;
+  width: 204px;
   height: auto;
   margin-bottom: 1.35rem;
 }
