@@ -171,7 +171,7 @@
               <figcaption>
                 <span class="badge-kicker">2026 Chamber member</span>
                 <span class="badge-name">Preston County Chamber of Commerce</span>
-                <a class="badge-detail" href="images/resource/preston-chamber-membership-2026.png">View full-size badge</a>
+                <a class="badge-detail" id="badge-viewer-trigger" href="images/resource/preston-chamber-membership-2026.png">View full-size badge</a>
               </figcaption>
             </figure>
           </aside>
@@ -287,7 +287,18 @@
         <p class="copyright">Handcrafted by <a href="https://kjmagill.com" target="_blank" rel="noopener noreferrer">KJ Magill</a> &copy; 2026</p>
       </div>
     </footer>
+    <dialog class="badge-viewer" id="badge-viewer" aria-labelledby="badge-viewer-title">
+      <div class="badge-viewer-bar">
+        <h2 id="badge-viewer-title">2026 Chamber badge</h2>
+        <form method="dialog">
+          <button class="badge-viewer-close" type="submit" autofocus>Close</button>
+        </form>
+      </div>
+      <img src="images/resource/preston-chamber-membership-2026.png" alt="Preston County Chamber of Commerce: Proud Member &amp; Supporter 2026. Connect. Grow. Prosper." width="1181" height="1181" loading="lazy" decoding="async">
+    </dialog>
+
     <script src="js/site.js"></script>
+    <script src="js/badge-viewer.js"></script>
     <script src="js/practice.js"></script>
   </body>
 </html>

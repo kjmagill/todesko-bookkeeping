@@ -824,6 +824,63 @@ body.nav-open .site-header {
   text-wrap: balance;
 }
 
+/* Full-size Chamber badge -------------------------------- */
+
+html:has(.badge-viewer[open]) {
+  overflow: hidden;
+}
+
+.badge-viewer {
+  width: min(46rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  padding: 0;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.badge-viewer::backdrop {
+  background: rgba(12, 23, 42, 0.82);
+}
+
+.badge-viewer-bar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.badge-viewer-bar h2 {
+  margin: 0;
+  font: 600 1rem / 1.25 var(--sans);
+}
+
+.badge-viewer-close {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--navy);
+  background: var(--navy);
+  color: var(--cream);
+  font: 600 0.9rem / 1 var(--sans);
+  cursor: pointer;
+}
+
+.badge-viewer img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: calc(100% - 1.5rem);
+  max-height: max(10rem, calc(100vh - 7rem));
+  max-height: max(10rem, calc(100dvh - 7rem));
+  margin: 0.75rem auto;
+}
+
 /* Talk / forms ------------------------------------------ */
 
 .talk-grid,
