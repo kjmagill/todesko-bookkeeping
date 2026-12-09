@@ -20,6 +20,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
     <link href="css/site.css" rel="stylesheet">
+    <link href="css/practice.css" rel="stylesheet">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -91,93 +92,59 @@
     </header>
 
     <main id="main">
-      <section class="hero shell">
-        <div class="hero-intro">
-          <p class="dateline"><span>Kingwood, West Virginia</span></p>
-          <h1>Bookkeeping, payroll, and QuickBooks for small businesses.</h1>
-        </div>
-        <div class="hero-layout">
-          <div class="hero-copy">
-            <p class="lede">You work with Lauren directly, on-site or virtually, on a schedule built around yours.</p>
-            <p class="hero-notes">
-              <span>QuickBooks certified</span>
-              <span>Preston County</span>
-              <span>Since 2020</span>
-            </p>
-            <div class="hero-actions">
-              <a class="btn" data-calendly href="https://calendly.com/todeskobookkeeping/15min">
-                Book a 15-minute call
-                <svg viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.25"/></svg>
-              </a>
-              <a class="hero-phone" href="tel:+13046926223">(304) 692-6223</a>
+      <section class="practice-opening shell" aria-labelledby="practice-title">
+        <p class="practice-location">A small-business bookkeeping practice <span>Kingwood, West Virginia</span></p>
+        <div class="practice-introduction" id="about">
+          <div class="personal-note">
+            <div class="personal-heading">
+              <img src="images/resource/about.png" alt="Lauren Todesko" width="459" height="630" fetchpriority="high">
+              <div><p class="eyebrow">Your bookkeeper, personally.</p><h1 id="practice-title">Hi, I’m Lauren.</h1><p class="personal-role">Owner, Lauren Todesko Bookkeeping</p></div>
             </div>
+            <p class="personal-lede">You run your business.<br>I’ll help you keep the books.</p>
+            <p class="personal-body">I work directly with small business owners on bookkeeping, payroll and QuickBooks. On-site or virtually, we’ll work around your busy calendar.</p>
+            <a class="text-link" href="our-story.html">A little more about me <span aria-hidden="true">↗</span></a>
           </div>
-          <figure class="portrait">
-            <div class="portrait-stage">
-              <img src="images/resource/about.png" alt="Lauren Todesko, owner of Lauren Todesko Bookkeeping" width="459" height="630">
-            </div>
-            <figcaption>
-              <span class="portrait-name">Lauren Todesko</span>
-              <span class="portrait-role">Owner</span>
-            </figcaption>
-          </figure>
+          <nav class="service-index" aria-label="Choose a service">
+            <p class="eyebrow">What can I help you with?</p>
+            <a href="#bookkeeping"><span class="index-number">01</span><span><strong>Bookkeeping</strong><small>The everyday details, accounted for.</small></span><span aria-hidden="true">↘</span></a>
+            <a href="#payroll"><span class="index-number">02</span><span><strong>Payroll</strong><small>Checks, reporting and tax payments.</small></span><span aria-hidden="true">↘</span></a>
+            <a href="#quickbooks"><span class="index-number">03</span><span><strong>QuickBooks</strong><small>Get set up. Get more from your tools.</small></span><span aria-hidden="true">↘</span></a>
+            <p class="index-conversation">Not sure where to start? <a data-calendly href="https://calendly.com/todeskobookkeeping/15min">Book a 15-minute call ↗</a></p>
+          </nav>
+        </div>
+        <div class="practice-footnote"><span>Working with small businesses since 2020</span><span>On-site &amp; virtual</span></div>
+      </section>
+
+      <section class="service-guide" id="services" aria-labelledby="guide-title">
+        <div class="shell guide-layout">
+          <div class="guide-heading"><p class="eyebrow">The service guide</p><h2 id="guide-title">A closer look at<br>the day-to-day.</h2><p>From recording transactions to understanding your reports, here’s where I can help.</p><a href="#working-together" class="text-link">How we’ll work together ↓</a></div>
+          <div class="guide-entries">
+            <article class="guide-entry" id="bookkeeping" tabindex="-1">
+              <div class="entry-heading"><span>01</span><h3>Bookkeeping</h3></div>
+              <p>For business owners who need help keeping financial transactions organized while they focus on running their business.</p>
+              <ul><li>Accounts receivable: entry, invoicing, deposits, collection and aging analysis.</li><li>Accounts payable: entry, bill paying and aging analysis.</li><li>Record-keeping setup, bank reconciliations and expensing.</li></ul>
+              <p class="conversation-note"><span>Let’s discuss</span> Your current records and the day-to-day tasks you need help with.</p>
+              <div class="report-note" id="reports" tabindex="-1"><h4>Need custom financial reports?</h4><p>I also help prepare financial statements according to professional standards, without opinion or assurance of the underlying information provided.</p></div>
+            </article>
+            <article class="guide-entry" id="payroll" tabindex="-1">
+              <div class="entry-heading"><span>02</span><h3>Payroll</h3></div>
+              <p>For small businesses managing the time and detail that payroll requires.</p>
+              <ul><li>Payroll balancing, reporting and tax payments.</li><li>Preparation of checks and forms, including W-2 and 1099.</li></ul>
+              <p class="conversation-note"><span>Let’s discuss</span> How you handle payroll now and where you need support.</p>
+            </article>
+            <article class="guide-entry" id="quickbooks" tabindex="-1">
+              <div class="entry-heading"><span>03</span><h3>QuickBooks<span class="trademark">™</span></h3></div>
+              <p>For owners getting started with QuickBooks or looking to use the platform more effectively.</p>
+              <ul><li>Guidance on product selection, installation and configuration.</li><li>Help using financial statements, reports and graphs.</li></ul>
+              <p class="conversation-note"><span>Let’s discuss</span> Your current setup and the information you need from it.</p>
+            </article>
+          </div>
         </div>
       </section>
 
-      <section class="section" id="about">
-        <div class="shell chapter">
-          <div>
-            <p class="folio"><span class="folio-num">01</span></p>
-            <h2>Hi, I'm Lauren.</h2>
-          </div>
-          <div class="prose">
-            <p>
-              Great to meet you, and welcome to the digital home of Lauren Todesko Bookkeeping, LLC. My company is a friendly and family-focused bookkeeping business, helping small business owners and operators record their financial transactions so they can focus on running theirs. We work on-site and virtually, on a schedule that accommodates your busy calendar.
-            </p>
-            <p>
-              Please look through our services and qualifications, then give me a call, send a text, or email, so we can begin our journey of working together. Your books will love it, and so will you.
-            </p>
-            <a class="text-link story-link" href="our-story.html">Read our story</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section services" id="services">
-        <div class="shell">
-          <div class="section-head">
-            <p class="folio"><span class="folio-num">02</span></p>
-            <h2>Services</h2>
-            <p class="lede">Record keeping, QuickBooks, payroll, and the reports that help you decide.</p>
-          </div>
-          <article class="service" id="bookkeeping">
-            <div class="service-num">01</div>
-            <h3>Bookkeeping</h3>
-            <p>
-              Perfect record keeping is the basis of any good business, but it takes a lot of your time and attention. We can manage your Accounts Receivable (entry, invoicing, deposits, collection, aging analysis) and Accounts Payable (entry, bill paying, aging analysis). We work closely with you on your record-keeping system's setup and day-to-day responsibilities like bank reconciliations and expensing.
-            </p>
-          </article>
-          <article class="service" id="quickbooks">
-            <div class="service-num">02</div>
-            <h3>QuickBooks&trade;</h3>
-            <p>
-              QuickBooks&trade; is a great tool, providing valuable and timely information like financial statements, reports, and graphs. If you purchase the right product, install, configure, and use it properly, it provides the correct information. We help you get started with the platform, use it more efficiently and more effectively. The initial setup and installation of QuickBooks&trade; can be tricky — allow us to guide you right from the start.
-            </p>
-          </article>
-          <article class="service" id="payroll">
-            <div class="service-num">03</div>
-            <h3>Payroll</h3>
-            <p>
-              Payroll is time-consuming and complicated, an obstacle to any small business due to the legal and IRS requirements. We help you balance your payroll, take care of reporting and tax payments, and prepare checks and forms like W-2 and 1099. Lose your worries and reclaim your time.
-            </p>
-          </article>
-          <article class="service" id="reports">
-            <div class="service-num">04</div>
-            <h3>Custom Financial Reports</h3>
-            <p>
-              We help you prepare financial statements according to professional standards, without opinion or assurance of the underlying information provided. These statements can be a great tool to make financial decisions. Rely on our expertise and quality of service to make the best decision for your business.
-            </p>
-          </article>
-        </div>
+      <section class="working-together shell" id="working-together" aria-labelledby="working-title">
+        <div class="working-heading"><p class="eyebrow">Working together</p><h2 id="working-title">Your business.<br>Our conversation.</h2><p>You’ll work with me directly, on-site or virtually, on a schedule that accommodates your calendar.</p></div>
+        <div class="working-details"><h3>Let’s start with what you need.</h3><p>Tell me about your business, the services you’re interested in and how you’re keeping your books today. We can talk about where you need support and how working together could fit your schedule.</p><a class="btn" data-calendly href="https://calendly.com/todeskobookkeeping/15min">Book a 15-minute call <span aria-hidden="true">↗</span></a><p class="working-contact">Prefer to reach out directly?<br><a href="tel:+13046926223">Call or text (304) 692-6223</a><br><a href="mailto:lauren@todeskobookkeeping.com">lauren@todeskobookkeeping.com</a></p></div>
       </section>
 
       <section class="section band" id="qualifications">
@@ -245,7 +212,7 @@
           </div>
           <div class="form-card">
             <p class="form-intro">
-              Ease your mind from worrying, free your heart and hands — we'll take care of your books. So you can be where you're needed: with your customers or with your family. Are you ready to start our journey together? Please fill out the form below, and let's connect.
+              Ease your mind from worrying, free your heart and hands. We'll take care of your books. So you can be where you're needed: with your customers or with your family. Are you ready to start our journey together? Please fill out the form below, and let's connect.
             </p>
             <form class="form-grid" method="post" action="https://usebasin.com/f/daeebc900f67" accept-charset="UTF-8">
               <label class="field">
@@ -321,5 +288,6 @@
       </div>
     </footer>
     <script src="js/site.js"></script>
+    <script src="js/practice.js"></script>
   </body>
 </html>

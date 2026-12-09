@@ -1,0 +1,82 @@
+/* Homepage editorial service guide. Interior routes retain their existing styles. */
+.eyebrow {font: 500 .72rem/1.5 var(--sans); letter-spacing:.13em; text-transform:uppercase; color:var(--muted);}
+.practice-opening {padding-top:2rem;}
+.practice-location {display:flex;justify-content:space-between;gap:1rem;padding-bottom:1rem;border-bottom:1px solid var(--line);font-size:.8rem;color:var(--muted);}
+.practice-introduction {display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,6vw,6rem);padding:3.5rem 0 3rem;}
+.personal-heading {display:flex;align-items:center;gap:1.5rem;}
+.personal-heading img {width:108px;height:139px;object-fit:cover;object-position:top;background:var(--paper-2);border-radius:50% 50% 0 0;flex:none;}
+.personal-heading h1 {font-size:clamp(2.4rem,3.8vw,3.7rem);margin:.65rem 0;}
+.personal-role {font-size:.78rem;color:var(--muted);}
+.personal-lede {font:400 clamp(1.8rem,2.5vw,2.4rem)/1.16 var(--serif);letter-spacing:-.02em;margin:1.7rem 0 1rem;}
+.personal-body {max-width:43ch;color:var(--ink-soft);font-size:1.05rem;line-height:1.65;margin-bottom:1.2rem;}
+.service-index {border-top:3px solid var(--brass);padding-top:1rem;}
+.service-index > a {display:grid;grid-template-columns:1.5rem 1fr 1.3rem;gap:.8rem;align-items:center;padding:1.2rem 0;border-bottom:1px solid var(--line);text-decoration:none;}
+.service-index > a:hover {background:var(--paper-2);}
+.index-number {font:italic 1rem var(--serif);color:var(--brass);align-self:start;padding-top:.3rem;}
+.service-index strong {display:block;font:400 2rem/1.15 var(--serif);letter-spacing:-.02em;}
+.service-index small {display:block;font-size:.85rem;color:var(--muted);margin-top:.3rem;}
+.index-conversation {font-size:.86rem;padding-top:1.1rem;}
+.index-conversation a {display:inline-block;text-underline-offset:4px;line-height:2;}
+.practice-footnote {display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;border-top:1px solid var(--line);font-size:.76rem;color:var(--muted);}
+.service-guide {background:#eee9df;padding:4.5rem 0;}
+.guide-layout {display:grid;grid-template-columns:.85fr 1.3fr;gap:clamp(2rem,8vw,8rem);align-items:start;}
+.guide-heading {position:sticky;top:calc(var(--header-h) + 2rem);}
+.guide-heading h2,.working-heading h2 {font-size:clamp(2.3rem,3.5vw,3.3rem);margin:1rem 0 1.25rem;}
+.guide-heading > p:not(.eyebrow),.working-heading > p:not(.eyebrow) {max-width:31ch;color:var(--ink-soft);}
+.guide-heading .text-link {display:inline-block;margin-top:1.5rem;}
+.guide-entry {padding:2.5rem 0;border-top:1px solid var(--line-strong);scroll-margin-top:1.5rem;}
+.guide-entry:first-child {padding-top:0;border-top:0;}
+.guide-entry:last-child {padding-bottom:0;}
+.entry-heading {display:flex;gap:1rem;align-items:baseline;margin-bottom:1rem;}
+.entry-heading > span {font:italic 1rem var(--serif);color:var(--brass);}
+.entry-heading h3 {font-size:2.3rem;}
+.guide-entry > p {font:400 1.2rem/1.5 var(--serif);color:var(--ink-soft);}
+.guide-entry ul {margin:1.2rem 0;}
+.guide-entry li {position:relative;padding-left:1rem;margin:.55rem 0;font-size:.98rem;}
+.guide-entry li::before {content:'·';position:absolute;left:0;color:var(--brass);}
+.guide-entry .conversation-note {font:400 .93rem/1.6 var(--sans);}
+.conversation-note span {font-weight:600;color:var(--ink);}
+.report-note {border-left:2px solid var(--brass);padding-left:1.2rem;margin-top:1.75rem;scroll-margin-top:1.5rem;}
+.report-note h4 {font:500 1.15rem var(--serif);margin:0 0 .5rem;}
+.report-note p {font-size:.9rem;color:var(--ink-soft);}
+.trademark {font:400 .9rem var(--sans);vertical-align:super;}
+.working-together {display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,8vw,8rem);padding-top:4.5rem;padding-bottom:4.5rem;}
+.working-details {border-left:1px solid var(--line);padding-left:2.5rem;}
+.working-details h3 {font-size:1.8rem;margin-bottom:1rem;}
+.working-details > p {color:var(--ink-soft);line-height:1.7;}
+.working-details .btn {margin:1.5rem 0;}
+.working-contact {font-size:.93rem;overflow-wrap:anywhere;}
+.working-contact a {display:inline-block;line-height:2;text-underline-offset:4px;}
+@media(max-width:760px) {
+ .practice-location {font-size:.7rem;flex-direction:column;gap:.3rem;}
+ .practice-introduction,.guide-layout,.working-together {grid-template-columns:1fr;gap:2rem;}
+ .practice-opening {padding-top:1.25rem;}
+ .practice-introduction {padding:2rem 0;}
+ .personal-heading {gap:1rem;}
+ .personal-heading img {width:76px;height:100px;}
+ .personal-heading h1 {font-size:2.25rem;}
+ .personal-heading .eyebrow {font-size:.62rem;letter-spacing:.08em;}
+ .personal-role {font-size:.7rem;}
+ .personal-lede {margin-top:1.4rem;}
+ .service-index > a {padding:1rem 0;}
+ .practice-footnote {font-size:.68rem;}
+ .service-guide,.working-together {padding-top:3rem;padding-bottom:3rem;}
+ .guide-heading {position:static;}
+ .guide-heading h2 br {display:none;}
+ .working-details {padding:1.5rem 0 0;border-left:0;border-top:1px solid var(--line);}
+}
+/* Keep booking available above the service guide on phones. */
+@media(max-width:1039px) {
+ .header-bar {gap:.55rem;}
+ .btn.header-cta {display:inline-flex;margin-left:auto;min-height:44px;padding:.65rem .65rem;font-size:.8rem;white-space:nowrap;}
+ .nav-toggle {margin-left:0;flex:none;}
+ .badge-card {margin-inline:0;max-width:100%;}
+}
+@media(max-width:440px) {
+ .header-bar .brand {gap:.35rem;}
+ .header-bar .brand-mark {width:28px;height:28px;}
+ .header-bar .brand-name {font-size:.92rem;}
+ .header-bar .brand-sub {display:none;}
+ .header-bar .nav-toggle {width:32px;}
+ .header-bar .btn.header-cta {font-size:.74rem;padding-inline:.45rem;}
+}
