@@ -1,0 +1,6 @@
+.policy-copy{max-width: min(calc(100% - 3rem), 48rem); padding-bottom:clamp(3rem,7vw,6rem); overflow-wrap:anywhere}
+.policy-copy h2{margin:1.65em 0 .55em; font:500 clamp(1.45rem,3vw,2rem)/1.15 var(--serif)}
+.policy-copy p,.policy-copy ul{margin:0 0 1em}
+.policy-copy ul{padding-inline-start:1.25em;list-style:disc}
+.policy-copy li+li{margin-top:.4em}
+.policy-copy a{text-decoration:underline;text-underline-offset:.18em}
