@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
-    <link href="css/site.css" rel="stylesheet">
+    <link href="css/site.css?v=story-portrait" rel="stylesheet">
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -64,8 +64,12 @@
 
     <main id="main">
       <figure class="story-hero">
-        <img src="images/resource/family-web.jpg" alt="Lauren Todesko with her husband and two children, outdoors in Kingwood" width="2400" height="561">
-        <figcaption class="shell">
+        <img src="images/resource/todesko-family-portrait-1356.webp"
+             srcset="images/resource/todesko-family-portrait-640.webp 640w, images/resource/todesko-family-portrait-1356.webp 1356w"
+             sizes="min(46rem, calc(100vw - 2 * clamp(1.25rem, 4vw, 3rem)))"
+             alt="Lauren Todesko with her husband and two children outdoors"
+             width="1356" height="1365">
+        <figcaption>
           <span>Kingwood, West Virginia</span>
           The Todesko family
         </figcaption>
