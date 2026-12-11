@@ -1115,23 +1115,26 @@ html:has(.badge-viewer[open]) {
 }
 
 .story-hero {
-  max-width: 46rem;
-  margin: clamp(1.25rem, 3.6vw, 3rem) auto 0;
-  width: min(46rem, calc(100% - 2 * var(--margin)));
+  margin: 0;
 }
 
 .story-hero img {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1;
   object-fit: cover;
-  object-position: center 48%;
+  object-position: center;
 }
 
-@media (min-width: 640px) {
+@media (max-width: 959px) {
   .story-hero img {
-    aspect-ratio: 5 / 4;
+    aspect-ratio: 2 / 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .story-hero img {
+    aspect-ratio: 6 / 5;
   }
 }
 
